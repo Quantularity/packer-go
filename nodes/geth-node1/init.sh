@@ -1,0 +1,1 @@
+geth --datadir ./mychain1 init genesis.json
