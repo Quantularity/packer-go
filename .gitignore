@@ -35,3 +35,6 @@ packer-go
 mychain1/
 mychain2/
 hand_log/
+
+# go cache
+.gocache/
